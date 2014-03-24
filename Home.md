@@ -1,1 +1,1 @@
-Welcome to the repoman wiki!
+Welcome to the Open Wireless wiki!
