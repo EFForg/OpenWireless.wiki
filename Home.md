@@ -1,1 +1,13 @@
 Welcome to the Open Wireless wiki!
+
+Project Areas
+
+* [[Goals of the project]]
+* [[Dev stuff]]
+* [[User Experience]]
+* [[Analysis]]
+* [[Quality Assurance]]
+
+
+[[Contacts]] - [Open Wireless Movement](https://openwireless.org/) - [Electronic Frontier Foundation](https://www.eff.org/)
+
