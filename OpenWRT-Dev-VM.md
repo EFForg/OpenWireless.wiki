@@ -10,7 +10,6 @@ To open, simply double-click the appliance and it should appear in VirtualBox.
 
 The VM uses port forwarding for SSH. Use port 2200 to SSH into the VM.
 
-|*username*|root|
-|*password*|asdf1234|
-|*ssh*|ssh -p 2200 root@localhost|
-
+| username | password | SSH                        |
+|----------|----------|----------------------------|
+| root     | asdf1234 | ssh -p 2200 root@localhost |
