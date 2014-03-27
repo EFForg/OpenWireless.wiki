@@ -4,7 +4,7 @@ Once you have VirtualBox, download the OpenWRT appliance:
 
 https://www.dropbox.com/s/tsb3kchw4nvdzek/openwrt-12.09-tweff.ova (contact [@lmcgrath](https://github.com/lmcgrath) for access)
 
-To open, simply double-click the appliance and it should appear in VirtualBox.
+To open, simply double-click the appliance and it should appear in VirtualBox. Note: if you have a VM with the same name, openwrt, it may cause fail to load, simple rename or move it. 
 
 ### SSH Access
 
