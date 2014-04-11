@@ -1,3 +1,4 @@
 Getting your environment setup:
 
-* [[OpenWRT Dev VM]]
+* [[OpenWRT Dev VM for Windows]]
+* [[OpenWRT Dev VM for Mac]]
