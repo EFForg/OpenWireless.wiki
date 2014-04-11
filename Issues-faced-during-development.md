@@ -1,0 +1,1 @@
+1. The JSON RPC API documentation mentions a number of LUCI functions. It appears that all those functions are exposed but only the functions exposed by the libraries are accessible via the API.
