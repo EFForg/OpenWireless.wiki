@@ -5,7 +5,8 @@
    3. sys
    4. ipkg
    5. auth
-   Only methods within these libraries are accessible via 
+   
+Only methods within these libraries are accessible via 
 ```
 /cgi-bin/luci/rpc/LIBRARY?auth=TOKEN
 ```
