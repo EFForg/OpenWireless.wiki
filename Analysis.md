@@ -5,11 +5,5 @@ You can see the milestones [here](https://github.com/TWEFF/OpenWireless/issues/m
 
 If you wish to suggest a feature please add it to the issues section and label it as a suggestion.
 
-## Basic Architecture
-![Basic Architecture](https://github.com/TWEFF/OpenWireless/blob/master/Images/openwireless%20admin%20ui.png?raw=true)
-
-## Tech stack
-![Tech Stack](https://github.com/TWEFF/OpenWireless/blob/master/Images/tech%20stack.png?raw=true)
-
 ## User Path
 ![User path, setup and management](https://github.com/TWEFF/OpenWireless/blob/master/Images/user%20path.png?raw=true)
