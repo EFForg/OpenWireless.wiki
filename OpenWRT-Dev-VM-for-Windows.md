@@ -1,6 +1,5 @@
 Follow the getting started instructions here:
 https://github.com/TWEFF/OpenWireless
 
-192Mb
-10Gb HD
-Virtual Box Disk Image
+Or preferably try this image, it is more complete
+https://thoughtworks.box.com/openwirelessvm
