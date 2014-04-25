@@ -7,6 +7,7 @@ Project Areas
 * [[User Experience]]
 * [[Analysis]]
 * [[Quality Assurance]]
+* [[Setting up the project on a router]]
 
 
 [[Contacts]] - [Open Wireless Movement](https://openwireless.org/) - [Electronic Frontier Foundation](https://www.eff.org/)
