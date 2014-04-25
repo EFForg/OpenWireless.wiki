@@ -6,6 +6,7 @@ Project Areas
 * [[Dev stuff]]
 * [[User Experience]]
 * [[Analysis]]
+* [[Decisions Log]]
 * [[Quality Assurance]]
 * [[Setting up the project on a router]]
 
