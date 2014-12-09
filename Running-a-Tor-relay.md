@@ -13,9 +13,10 @@ Here are some details sent to the OpenWireless mailing list by a contributor who
      and DNS server 172.30.42.1.
  * To forward Tor traffic
    * added the following lines to /etc/firewall.user:
+```
+iptables -I PREROUTING -t nat -i ge00 -p tcp --dport 9001 -j DNAT --to 172.30.42.2:9001
+iptables -I FORWARD -p tcp -d 172.30.42.2 --dport 9001 -j ACCEPT
 
-      iptables -I PREROUTING -t nat -i ge00 -p tcp --dport 9001 -j DNAT --to 172.30.42.2:9001
-      iptables -I FORWARD -p tcp -d 172.30.42.2 --dport 9001 -j ACCEPT
-
-      iptables -I PREROUTING -t nat -i ge00 -p tcp --dport 9030 -j DNAT --to 172.30.42.2:9030
-      iptables -I FORWARD -p tcp -d 172.30.42.2 --dport 9030 -j ACCEPT
+iptables -I PREROUTING -t nat -i ge00 -p tcp --dport 9030 -j DNAT --to 172.30.42.2:9030
+iptables -I FORWARD -p tcp -d 172.30.42.2 --dport 9030 -j ACCEPT
+```
