@@ -13,8 +13,8 @@ lead by Riscure. The outline for this track is provided below:
 #CHANGE ME : RISCURE PLEASE ADD CONTENT HERE
 
 **TRACK TWO** is focused on bringing new developers on board by having them take on items
-listed as up-for-grabs for the beta milestone : https://github.com/EFForg/OpenWireless/labels/up-for-grabs . Additionally more experienced developers can take on other items listed for
-the beta milestone : https://github.com/EFForg/OpenWireless/labels/up-for-grabs . The planning for this track is lead by Thoughtworks. The outline for this track is provided below:
+listed as [up-for-grabs](https://github.com/EFForg/OpenWireless/labels/up-for-grabs) for the beta milestone . Additionally more experienced developers can take on other items listed for
+the [beta milestone](https://github.com/EFForg/OpenWireless/issues?q=is%3Aopen+is%3Aissue+milestone%3Abeta). The planning for this track is lead by Thoughtworks. The outline for this track is provided below:
 
 #CHANGE ME : THOUGHTWORKS PLEASE ADD CONTENT HERE 
 
