@@ -9,7 +9,7 @@ Project Areas
 * [[Decisions Log]]
 * [[Quality Assurance]]
 * [[Setting up the project on a router]]
-
+* [[Hackathons]]
 
 [[Contacts]] - [Open Wireless Movement](https://openwireless.org/) - [Electronic Frontier Foundation](https://www.eff.org/)
 
