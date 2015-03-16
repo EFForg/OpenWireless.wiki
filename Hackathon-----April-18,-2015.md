@@ -6,15 +6,12 @@
 Participation in the hackathon is expected from OpenWRT core developers, Qualcomm security team and Prpl Foundation in addition to employees of Riscure, Thoughtworks and EFF.  
 
 
-**TRACK ONE** is focused on hardening the router security by reviewing the code and 
-conducting vulnerability tests directly on the routers. The planning for this track is
-lead by Riscure. The outline for this track is provided below: 
+**TRACK ONE** the security track is focused on hardening the routers by reviewing the code and 
+conducting vulnerability tests directly on routers that will be available to participants. The planning for this track is lead by Riscure. The outline for this track is provided below: 
 
 #CHANGE ME : RISCURE PLEASE ADD CONTENT HERE
 
-**TRACK TWO** is focused on bringing new developers on board by having them take on items
-listed as [up-for-grabs](https://github.com/EFForg/OpenWireless/labels/up-for-grabs) for the beta milestone . More experienced developers can take on other items listed for
-the [beta milestone](https://github.com/EFForg/OpenWireless/issues?q=is%3Aopen+is%3Aissue+milestone%3Abeta). The planning for this track is lead by Thoughtworks. The outline for this track is provided below:
+**TRACK TWO** the development track is focused on bringing new developers on board, by having them take on items listed as [up-for-grabs](https://github.com/EFForg/OpenWireless/labels/up-for-grabs) for the beta milestone. More experienced developers can take on other items listed for the [beta milestone](https://github.com/EFForg/OpenWireless/issues?q=is%3Aopen+is%3Aissue+milestone%3Abeta). The planning for this track is lead by Thoughtworks. The outline for this track is provided below:
 
 #CHANGE ME : THOUGHTWORKS PLEASE ADD CONTENT HERE 
 
