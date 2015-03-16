@@ -1,4 +1,4 @@
-# Security and Development Hackathon
+## Security and Development Hackathon
 
 [Riscure](https://www.riscure.com/), [Thoughtworks](http://www.thoughtworks.com/) and [EFF](https://www.eff.org) are organizing a twin track, full day hackathon for the 
 [openwireless router](https://openwireless.org/router/download) on April 18, 2015 at 
