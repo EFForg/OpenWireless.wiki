@@ -2,7 +2,7 @@
 
 [Riscure](https://www.riscure.com/), [Thoughtworks](http://www.thoughtworks.com/) and [EFF](https://www.eff.org) are organizing a twin track, full day hackathon for the 
 [openwireless router](https://openwireless.org/router/download) on April 18, 2015 at 
-[Riscure's offices](https://www.riscure.com/contact/) in San Francisco. The event is being sponsored by the [Prpl Foundation](http://prplfoundation.org/), who are supporting OpenWRT developers through the [prplwrt project](http://prplfoundation.org/prplwrt/).
+[Riscure's San Francisco office](https://www.riscure.com/contact/). The event is being sponsored by the [Prpl Foundation](http://prplfoundation.org/), who are supporting OpenWRT developers through the [prplwrt project](http://prplfoundation.org/prplwrt/).
 Participation in the hackathon is expected from OpenWRT core developers, Qualcomm security team and Prpl Foundation in addition to employees of Riscure, Thoughtworks and EFF.  
 
 
