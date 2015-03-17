@@ -7,7 +7,6 @@ Participation in the hackathon is expected from OpenWRT core developers, Qualcom
 
 
 **TRACK ONE**, the security track, is focused on hardening the routers by reviewing the code and conducting vulnerability tests directly on routers that will be available to participants. The planning for this track is lead by Riscure. The outline for this track is provided below:
-* Threat modeling for openwireless.
 * Introduction to relevant tools and techniques provided for beginners. Tools TBD but possibilities include traffic sniffing, packet injection, fuzzing, static analysis, writing exploit code, etc.
 * Source code analysis targeting web ui and platform.
 * Penetration testing against several routers:
