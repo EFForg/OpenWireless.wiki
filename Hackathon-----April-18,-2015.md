@@ -1,9 +1,9 @@
 ## Security and Development Hackathon
 
-[Riscure](https://www.riscure.com/), [Thoughtworks](http://www.thoughtworks.com/) and [EFF](https://www.eff.org) are organizing a twin track, full day hackathon for the 
+[Riscure](https://www.riscure.com/), [ThoughtWorks](http://www.thoughtworks.com/) and [EFF](https://www.eff.org) are organizing a twin track, full day hackathon for the 
 [openwireless router](https://openwireless.org/router/download) on April 18, 2015 at 
 [Riscure's San Francisco office](https://www.riscure.com/contact/). The event is being sponsored by the [Prpl Foundation](http://prplfoundation.org/), who are supporting OpenWRT developers through the [prplwrt project](http://prplfoundation.org/prplwrt/).
-Participation in the hackathon is expected from OpenWRT core developers, Qualcomm security team and Prpl Foundation in addition to employees of Riscure, Thoughtworks and EFF.  
+Participation in the hackathon is expected from OpenWRT core developers, Qualcomm security team and Prpl Foundation in addition to employees of Riscure, ThoughtWorks and EFF.  
 
 
 **TRACK ONE**, the security track, is focused on hardening the routers by reviewing the code and conducting vulnerability tests directly on routers that will be available to participants. The planning for this track is lead by Riscure. The outline for this track is provided below:
@@ -15,7 +15,7 @@ Participation in the hackathon is expected from OpenWRT core developers, Qualcom
   * attack from WIFI
   * possible attack from LAN too
 
-**TRACK TWO**, the development track, is focused on bringing new developers on board, by having them take on items listed as [up-for-grabs](https://github.com/EFForg/OpenWireless/labels/up-for-grabs) for the beta milestone. More experienced developers can take on other items listed for the [beta milestone](https://github.com/EFForg/OpenWireless/issues?q=is%3Aopen+is%3Aissue+milestone%3Abeta). The planning for this track is lead by Thoughtworks.
+**TRACK TWO**, the development track, is focused on bringing new developers on board, by having them take on items listed as [up-for-grabs](https://github.com/EFForg/OpenWireless/labels/up-for-grabs) for the beta milestone. More experienced developers can take on other items listed for the [beta milestone](https://github.com/EFForg/OpenWireless/issues?q=is%3Aopen+is%3Aissue+milestone%3Abeta). The planning for this track is lead by ThoughtWorks.
 
 To prepare for this track please follow the [getting started with vagrant](https://github.com/EFForg/OpenWireless#vagrant-users) instructions and open a GitHub issue if you have any problems.
 
