@@ -15,11 +15,12 @@ Participation in the hackathon is expected from OpenWRT core developers, Qualcom
   * attack from WIFI
   * possible attack from LAN too
 
-**TRACK TWO**, the development track, is focused on bringing new developers on board, by having them take on items listed as [up-for-grabs](https://github.com/EFForg/OpenWireless/labels/up-for-grabs) for the beta milestone. More experienced developers can take on other items listed for the [beta milestone](https://github.com/EFForg/OpenWireless/issues?q=is%3Aopen+is%3Aissue+milestone%3Abeta). The planning for this track is lead by Thoughtworks. The outline for this track is provided below:
+**TRACK TWO**, the development track, is focused on bringing new developers on board, by having them take on items listed as [up-for-grabs](https://github.com/EFForg/OpenWireless/labels/up-for-grabs) for the beta milestone. More experienced developers can take on other items listed for the [beta milestone](https://github.com/EFForg/OpenWireless/issues?q=is%3Aopen+is%3Aissue+milestone%3Abeta). The planning for this track is lead by Thoughtworks.
 
-#CHANGE ME : THOUGHTWORKS PLEASE ADD CONTENT HERE 
+To prepare for this track please follow the [getting started with vagrant](https://github.com/EFForg/OpenWireless#vagrant-users) instructions and open a GitHub issue if you have any problems.
 
-
-
- 
+A few examples of the issues that need work:
+* [Use real Mustache templates in spec tests](https://github.com/EFForg/OpenWireless/issues/290)
+* [Add one more digit of precision to data rate display](https://github.com/EFForg/OpenWireless/issues/280)
+* [Verify entropy gathering](https://github.com/EFForg/OpenWireless/issues/179)
 
