@@ -5,7 +5,7 @@
 [Riscure's San Francisco office](https://www.riscure.com/contact/). The event is being sponsored by the [prpl Foundation](http://prplfoundation.org/), who are supporting OpenWRT developers through the [prplwrt project](http://prplfoundation.org/prplwrt/).
 Participation in the hackathon is expected from Qualcomm and prpl Foundation in addition to employees of Riscure, ThoughtWorks and EFF.  
 
-Please RSVP [here](https://www.eventbrite.com/e/openwireless-hackathon-tickets-16228166884): 
+Please RSVP [here](https://www.eventbrite.com/e/openwireless-hackathon-tickets-16228166884).
 
 **TRACK ONE**, the security track, is focused on hardening the routers by reviewing the code and conducting vulnerability tests directly on routers that will be available to participants. The planning for this track is lead by Riscure. The outline for this track is provided below:
 * Introduction to relevant tools and techniques provided for beginners. Tools TBD but possibilities include traffic sniffing, packet injection, fuzzing, static analysis, writing exploit code, etc.
