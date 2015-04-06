@@ -26,4 +26,4 @@ A few examples of the issues that need work:
 
 ### Hackathon code of conduct
 
-We have a [hackathon code of conduct](https://github.com/EFForg/OpenWireless/wiki/OpenWireless-Hackathon-Code-of-Conduct). An onsite contact person for questions or reporting code violations will be advertised at the hackathon. Meanwhile if you have any questions please contact us by opening an [issue on github.](https://github.com/EFForg/OpenWireless/issues).  
+We have a [hackathon code of conduct](https://github.com/EFForg/OpenWireless/wiki/OpenWireless-Hackathon-Code-of-Conduct). An onsite contact person for questions or reporting code violations will be advertised at the hackathon. Meanwhile if you have any questions please contact us by opening an [issue on github.](https://github.com/EFForg/OpenWireless/issues) 
