@@ -24,6 +24,9 @@ A few examples of the issues that need work:
 * [Add one more digit of precision to data rate display](https://github.com/EFForg/OpenWireless/issues/280)
 * [Verify entropy gathering](https://github.com/EFForg/OpenWireless/issues/179)
 
+If you have any questions please contact us by opening an [issue on github.](https://github.com/EFForg/OpenWireless/issues) 
+
+
 ### Hackathon code of conduct
 
-We have a [hackathon code of conduct](https://github.com/EFForg/OpenWireless/wiki/OpenWireless-Hackathon-Code-of-Conduct). An onsite contact person for questions or reporting code violations will be advertised at the hackathon. Meanwhile if you have any questions please contact us by opening an [issue on github.](https://github.com/EFForg/OpenWireless/issues) 
+We have a [hackathon code of conduct](https://github.com/EFForg/OpenWireless/wiki/OpenWireless-Hackathon-Code-of-Conduct). The onsite contact person for questions or reporting code violations is Jenny Subil -- Phone: (415) 967-2352, Email: hr@na.riscure.com . 
