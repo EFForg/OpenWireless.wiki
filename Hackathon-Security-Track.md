@@ -21,6 +21,7 @@ Username: openwirelesshackathon
 Password: will be written on the whiteboard in the lounge
 
 In detail:
+
 1. Login as owner with details above
 1. Add your private github account as a contributor (push rights)
 1. Logout as owner, login as your private github
