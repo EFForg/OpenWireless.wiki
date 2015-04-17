@@ -24,8 +24,7 @@ In detail:
 1. Login as owner with details above
 1. Add your private github account as a contributor (push rights)
 1. Logout as owner, login as your private github
-1. Copy the template at TODOJASPER into a new page for your team
-1. Go to TODOJASPER to 'register' your team and create a link to your team page. 
+1. Go to [[https://github.com/openwirelesshackathon/SecurityTrack/wiki]] to 'register' your team and create a link to your team page. 
 
 With great power comes great responsibility. We are very aware you can fsck up the wiki with that admin account and give everyone a bad day. 
 
