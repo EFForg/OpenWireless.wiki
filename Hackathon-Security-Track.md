@@ -35,6 +35,9 @@ Again, have a look at Slack, but also the getting started section below. There a
 ## Presenting your results
 You can use the team wiki page to keep notes; just wrap a nice bow around it by the end of the day so that others may pick up where you left off. At the end of the day, we'll have 2 minute pitches. This is where you can brag on what you did and what you found. 
 
+## Additional challenge with prize!
+There is an ongoing contest for root. The subgoal here is to show that root cannot be easily achieved on the router. The first team to show Ranga a working root exploit can pull a BTC wallet and will win $50 in BTC!
+
 # Gettin' hackin'
 The main security objective of the router is to protect the confidentiality, availability and integrity of the different network segments (LAN, WAN, Private and Public Wifi) from various attackers. There are two sections below describe different attack vectors and what an attacker shouldn't be able to do, and interesting targets to look at.
 
