@@ -1,4 +1,4 @@
-## Security and Development Hackathon
+# Security and Development Hackathon
 
 [Riscure](https://www.riscure.com/), [ThoughtWorks](http://www.thoughtworks.com/) and [EFF](https://www.eff.org) are organizing a twin track, full day hackathon for the 
 [openwireless router](https://openwireless.org/router/download) on April 18, 2015 at 
@@ -6,6 +6,23 @@
 Participation in the hackathon is expected from Qualcomm and prpl Foundation in addition to employees of Riscure, ThoughtWorks and EFF.  
 
 Please RSVP [here](https://www.eventbrite.com/e/openwireless-hackathon-tickets-16228166884).
+
+## Agenda
+* 10am-10:30am Introductions 
+   * Jasper (Riscure) opening; volunteer team intro
+   * Jack (ThoughtWorks): intro dev track
+   * Jasper: intro [[security track|Hackathon-Security-Track]]
+   * Core contributors intro: Imre, Dave Taht, Eric Schultz, (any others?)
+   * Jenny announcements facilities (food, tshirts, safety, twitter/instagram, etc)
+   * Rest of day agenda / other items to add?
+   * Starting points: slack channels, wiki, "team forming", helpdesk
+* 10:45am Team forming
+* 2:00pm FCC rule impact discussion with Eric Shultz
+* 5:00pm finales 
+   * Each team gives a 2 min pitch about what they achieved - timed & you will be shot
+   * Vote for best dev or sec team!
+
+## Tracks
 
 **TRACK ONE**, the [[security track|Hackathon-Security-Track]], is focused on hardening the routers by reviewing the code and conducting vulnerability tests directly on routers that will be available to participants. The planning for this track is lead by Riscure. The outline for this track is provided below:
 * Introduction to relevant tools and techniques provided for beginners. Tools TBD but possibilities include traffic sniffing, packet injection, fuzzing, static analysis, writing exploit code, etc.
@@ -27,6 +44,6 @@ A few examples of the issues that need work:
 If you have any questions please contact us by opening an [issue on github.](https://github.com/EFForg/OpenWireless/issues) 
 
 
-### Hackathon code of conduct
+## Hackathon code of conduct
 
 We have a [hackathon code of conduct](https://github.com/EFForg/OpenWireless/wiki/OpenWireless-Hackathon-Code-of-Conduct). The onsite contact person for questions or reporting code violations is Jenny Subil -- Phone: (415) 967-2352, Email: hr@na.riscure.com . 
