@@ -56,13 +56,13 @@ before starting work. If someone's already on it and you really wanted to work
 on that issue we encourage you to work together. We will have plenty of extra
 keyboards and mice to set up pairing stations.
 
-And of course, when you do start working on something, please leave a comment
-on the GitHub issue.
+And of course, *when you do start working on something, please leave a comment
+on the GitHub issue*.
 
 ## Developer Workflow
 
-All development is done off the `master` branch, so please branch off and
-submit pull requests directly from and to `master`.
+All development is done off the `master` branch, so please **branch off and
+submit pull requests directly from and to `master`**.
 
 As for code style: two spaces for JavaScript, four for Python, no tabs. Spaces
 between function arguments, before braces, and around operators. In Python,
@@ -72,15 +72,15 @@ to write tests and document code well.
 
 Some security guidelines: Strongly avoid jQuery's `.html(data)` and Handlebars'
 triple-stache `{{{data}}}}`. They make it easy to create an XSS vulnerability by
-accident. Similarly, in Python, never set shell=True when calling binaries.
+accident. Similarly, in Python, never set `shell=True` when calling binaries.
 
 While working on your task, feel free to reach out to the facilitators or other
-participants. Remember, the reason we are gathered here together is so we can
-help and collaborate with each other.
+participants. Remember, **the reason we are gathered here together is so we can
+help and collaborate with each other**.
 
 On that topic, we're also excited to get some collaboration between the two
-tracks. So before submitting a pull request, please grab someone from
-the security track and have them take a look at what you've done. You don't have
+tracks. So **before submitting a pull request, please grab someone from
+the security track** and have them take a look at what you've done. You don't have
 to wait until the end either – feel free to get some advice from a security
 analyst before you even start working. If you can't find anyone, grab a facilitator
 and we'll help connect you with someone.
