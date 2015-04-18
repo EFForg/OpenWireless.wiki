@@ -14,6 +14,7 @@ Please RSVP [here](https://www.eventbrite.com/e/openwireless-hackathon-tickets-1
    * Jasper: intro [[security track|Hackathon-Security-Track]]
    * Core contributors intro: Imre, Dave Taht, Eric Schultz, (any others?)
    * Jenny announcements facilities (food, tshirts, safety, twitter/instagram, etc)
+   * Robert announces how to get your network set up
    * Rest of day agenda / other items to add?
    * Starting points: slack channels, wiki, "team forming", helpdesk
 * 10:45am Team forming
