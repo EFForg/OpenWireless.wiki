@@ -10,7 +10,7 @@ Please RSVP [here](https://www.eventbrite.com/e/openwireless-hackathon-tickets-1
 ## Agenda
 * 10am-10:30am Introductions 
    * Jasper (Riscure) opening; volunteer team intro
-   * Jack (ThoughtWorks): intro dev track
+   * Jack (ThoughtWorks): intro [[dev track|Hackathon-Dev-Track]]
    * Jasper: intro [[security track|Hackathon-Security-Track]]
    * Core contributors intro: Imre, Dave Taht, Eric Schultz, (any others?)
    * Jenny announcements facilities (food, tshirts, safety, twitter/instagram, etc)
