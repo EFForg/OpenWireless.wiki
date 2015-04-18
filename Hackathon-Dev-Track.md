@@ -45,8 +45,8 @@ You can now navigate to http://localhost:8000 on your host machine.
 
 ## Picking up work
 
-Issues that are good to start on during the hackathon are [tagged with
-up-for-grabs](https://github.com/EFForg/OpenWireless/issues?q=is%3Aopen+is%3Aissue+label%3Aup-for-grabs)
+Issues that are good to start on during the hackathon are **[tagged with
+up-for-grabs](https://github.com/EFForg/OpenWireless/issues?q=is%3Aopen+is%3Aissue+label%3Aup-for-grabs)**
 
 Take a look through this list and see if anything catches your interest.
 
