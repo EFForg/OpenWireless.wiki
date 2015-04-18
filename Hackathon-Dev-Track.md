@@ -56,8 +56,8 @@ before starting work. If someone's already on it and you really wanted to work
 on that issue we encourage you to work together. We will have plenty of extra
 keyboards and mice to set up pairing stations.
 
-And of course, *when you do start working on something, please leave a comment
-on the GitHub issue*.
+And of course, **when you do start working on something, please leave a comment
+on the GitHub issue**.
 
 ## Developer Workflow
 
